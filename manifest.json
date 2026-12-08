@@ -1,12 +1,1 @@
-{
-  "product": "BIMA HMI OTA LAB",
-  "releaseVersion": "0.1.1",
-  "releaseType": "lab-ui-template-only",
-  "nodeId": "e091d6d3cb26a488",
-  "nodeType": "ui_template",
-  "nodeProperty": "format",
-  "artifact": "system-settings.html",
-  "sha256": "f3fb11bd0ff1c0fe3d4ac541581687495bbae784773bd5115f31e1cffbed5d22",
-  "warning": "PUBLIC TEST SANITIZED SAMPLE. HMI source still visible to anyone with this URL. LAB ONLY, no digital signature, NEVER production.",
-  "labReleaseNote": "Sample network addresses changed to 192.0.2.0/24 reserved documentation network; differs in SHA from original local pilot candidate."
-}
+{"actionsEnabled":false,"baseFlowsSha256":"d39e451ad47ea26cb5a73a80d4a6f6ff10bad896407aae1291cee40166edea90","baseVersion":"v0.1.5-review","changes":[{"baseNodeSha256":"5672d9e90f7bafcc1bb1da56957057e4ed849d7ebc2f3cb8a4f86b4bc6fe2916","field":"format","id":"441544c5727011be","replacements":[{"count":1,"new":"OTA SETTINGS · v0.1.6 <small","old":"OTA SETTINGS <small"}]},{"baseNodeSha256":"1cc4ce81962f199b794ff1fdf0f054ef1255539e2d34d3189ae2432a9ba2bc1c","field":"func","id":"55cc0efd58569bdb","replacements":[{"count":3,"new":"v0.1.6","old":"v0.1.5-review"},{"count":4,"new":"v0.1.5-review","old":"v0.1.4"}]}],"deviceAllowlist":["RTU-MF-068"],"labOnly":true,"nodeCount":358,"priorContractSha256":"e9b4b194ec1d7a2e0bd33e38464e38dad06b67eeab3749a64e14bff582955358","schema":"bima-ota-pilot-text-patch-v1","version":"v0.1.6"}
